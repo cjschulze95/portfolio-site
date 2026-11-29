@@ -144,3 +144,32 @@ footer {
     padding: 16px;
   }
 }
+/* Milestone 3: Accessibility */
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+#contact-form span[id$="-error"] {
+  display: block;
+  color: #fca5a5;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+[aria-invalid="true"] {
+  border: 2px solid #fca5a5;
+}
+
+#toggle-wireframe[hidden],
+#project-wireframe[hidden] {
+  display: none;
+}
