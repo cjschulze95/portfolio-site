@@ -6,6 +6,7 @@
   <meta name="description" content="Christopher Schulze's student portfolio: projects / work.">
   <title>Projects / Work | Christopher Schulze</title>
   <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
   <a href="#main-content">Skip to main content</a>
@@ -29,7 +30,11 @@
         <p><strong>Goal:</strong> Plan and structure a personal website with three connected pages.</p>
         <p><strong>Tools:</strong> HTML and a digital wireframe.</p>
         <p><strong>Status:</strong> Structure stage. Styling will come later.</p>
-        <figure>
+        <button type="button" id="toggle-wireframe'
+          aria-controls="project-wireframe"
+          aria-expanded="true" hidden>
+          Hide Wireframe</button>
+        <figure id="project-wireframe">
           <img src="wireframe.png" alt="Wireframe for Home, Projects / Work, and About / Contact, with palette and font notes." width="900">
           <figcaption>The initial layout plan for all three portfolio pages.</figcaption>
         </figure>
