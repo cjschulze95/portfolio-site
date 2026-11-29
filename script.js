@@ -1,6 +1,6 @@
 /* Milestone 3: DOM Interaction */
 
-const togglebutton = document.querySelector('#toggle-wireframe');
+const toggleButton = document.querySelector('#toggle-wireframe');
 const wireframe = document.querySelector('#project-wireframe');
 
 if (toggleButton && wireframe) {
@@ -9,28 +9,28 @@ if (toggleButton && wireframe) {
 toggleButton.addEventListener('click', function () {
   wireframe.hidden = !wireframe.hidden;
 
-                              ToggleButton.textContent = wireframe.hidden
+                              toggleButton.textContent = wireframe.hidden
   ? 'Show Wireframe'
                                 : 'Hide Wireframe';
 
                               toggleButton.setAttribute(
-                                'aria-expanded';
-  string(!Wireframe.hidden)
+                                'aria-expanded',
+  String(!wireframe.hidden)
   );
 });
 }
 
 /* Milestone 3: Form Validation */
 
-const form =document.querySelector('#contact-status');
+const form =document.querySelector('#contact-form');
 
 if (form) {
   const status = document.querySelector('#contact-status');
 
 const fields =[
   ['name', 'Please enter your name.'],
-  ['email', 'Please enter a vald email address.'],
-  ['subject', 'Please enter a subject.']
+  ['email', 'Please enter a valid email address.'],
+  ['subject', 'Please enter a subject.'],
   ['message', 'Please enter your message.']
   ];
 
